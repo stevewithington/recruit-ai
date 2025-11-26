@@ -1,0 +1,5 @@
+{
+  "name": "RecruitAI Assistant",
+  "description": "An intelligent candidate assessment agent that screens resumes against job descriptions, asks clarifying questions for ambiguous cases, and generates tailored interview guides.",
+  "requestFramePermissions": []
+}
