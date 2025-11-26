@@ -3,6 +3,8 @@
 
 RecruitAI is an intelligent, agentic application powered by Google Gemini that streamlines the resume screening process. It acts as an interactive assessment partner, helping recruiters and hiring managers evaluate candidates objectively and efficiently.
 
+![Home Screen](./.inc/home-screen.png "Home Screen")
+
 ## Core Features
 
 *   **Role Management Dashboard**: Create, manage, and track multiple open roles in one place.
